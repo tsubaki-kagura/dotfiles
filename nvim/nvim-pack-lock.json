@@ -46,7 +46,7 @@
       "src": "https://github.com/nvim-mini/mini.move.git"
     },
     "nvim-treesitter": {
-      "rev": "a8431a648b04037e054facbc59e6f16d352aebc8",
+      "rev": "cd617932b93b88306d0e54dfd74b1b79e94ab17a",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter.git"
     },
     "nvim-treesitter-context": {

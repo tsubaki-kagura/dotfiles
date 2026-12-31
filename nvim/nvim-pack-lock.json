@@ -1,0 +1,65 @@
+{
+  "plugins": {
+    "blink.cmp": {
+      "rev": "450825b13c2a0053ce045c7401593e55343aa8db",
+      "src": "https://github.com/saghen/blink.cmp.git"
+    },
+    "blink.indent": {
+      "rev": "2e9c9768affeaf3a48b2dc329eb59763012f79f6",
+      "src": "https://github.com/saghen/blink.indent.git"
+    },
+    "blink.lib": {
+      "rev": "e53ebc7dbb1794c97788c85c7c6100c0403ff586",
+      "src": "https://github.com/saghen/blink.lib.git"
+    },
+    "blink.pairs": {
+      "rev": "c382bc4ba0229211c8ae19491bb7aa930c051a42",
+      "src": "https://github.com/saghen/blink.pairs.git",
+      "version": ">=0.0.0"
+    },
+    "buffer_manager.nvim": {
+      "rev": "574ccf195a8e7627bc5b57f6c0c252844837fbee",
+      "src": "https://github.com/j-morano/buffer_manager.nvim.git"
+    },
+    "catppuccin": {
+      "rev": "0fc09c2756ba025daca0ade5134665cadd78c5c9",
+      "src": "https://github.com/catppuccin/nvim.git"
+    },
+    "lualine.nvim": {
+      "rev": "221ce6b2d999187044529f49da6554a92f740a96",
+      "src": "https://github.com/nvim-lualine/lualine.nvim.git"
+    },
+    "mason.nvim": {
+      "rev": "7b86cfde2dbd33c4e6fc42dd45f61a528af3201a",
+      "src": "https://github.com/tsubaki-kagura/mason.nvim.git"
+    },
+    "mini.files": {
+      "rev": "052452ba73af2d4b20d43788ea7c30c99f74f9ad",
+      "src": "https://github.com/nvim-mini/mini.files.git"
+    },
+    "mini.icons": {
+      "rev": "a1cd71362cf7dbb60dd9cdcfbd3cda9665b2b4a4",
+      "src": "https://github.com/nvim-mini/mini.icons.git"
+    },
+    "mini.move": {
+      "rev": "640f7e3524e4d749d4dcaf1b462d974c3d38bd73",
+      "src": "https://github.com/nvim-mini/mini.move.git"
+    },
+    "nvim-treesitter": {
+      "rev": "a8431a648b04037e054facbc59e6f16d352aebc8",
+      "src": "https://github.com/nvim-treesitter/nvim-treesitter.git"
+    },
+    "nvim-treesitter-context": {
+      "rev": "31ec3ecf0e9b3b62d6e725e4aeba5c4d19699800",
+      "src": "https://github.com/nvim-treesitter/nvim-treesitter-context.git"
+    },
+    "plenary.nvim": {
+      "rev": "eded66082f641f42cad18734c29be6a039fd8cc3",
+      "src": "https://github.com/tsubaki-kagura/plenary.nvim.git"
+    },
+    "tiny-cmdline.nvim": {
+      "rev": "8f5baa94dda890e8bcad6e303863a9b677e65707",
+      "src": "https://github.com/rachartier/tiny-cmdline.nvim.git"
+    }
+  }
+}
